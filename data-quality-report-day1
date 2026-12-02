@@ -1,0 +1,24 @@
+
+# Day 1 - Data Quality Report
+
+| Issue | Record | Finding | Action |
+|---|---|---|---|
+| Repeated customer names | Multiple | Different OrderIDs | Retained |
+| Missing Quantity | 1005 | Quantity calculated as 2 | Updated, pending verification |
+| Missing CustomerName | 1007 | Cannot identify customer | Left blank |
+| Inconsistent capitalization | Region | north instead of North | Corrected |
+| Date display | Multiple | #### due to column width | Adjusted column width |
+| Date sequence | 1005 | Unusual ordering | Flagged for review |
+| Product spelling | All | Consistent | No action |
+| Customer spelling | All | Consistent | No action |
+| Region consistency | All | No further issues identified | No action |
+
+## Conclusion
+
+The initial investigation identified missing values,
+a capitalization inconsistency, and a potential date
+sequence anomaly.
+
+Corrections were made only where sufficient evidence
+was available. Unresolved values were retained for
+further investigation rather than guessed.
