@@ -1,0 +1,13 @@
+OrderID,CustomerName,Region,Product,Quantity,UnitPrice,OrderDate
+1001,John Doe,North,Laptop,2,450000,2026-01-05
+1002,Jane Smith,South,Phone,1,250000,2026-01-06
+1003,Peter Obi,East,Tablet,3,180000,2026-01-07
+1004,John Doe,North,Laptop,2,450000,2026-01-05
+1005,Mary James,West,Phone,,250000,2026-01-09
+1006,David Musa,South,Monitor,2,120000,2026-01-10
+1007,,East,Keyboard,5,15000,2026-01-11
+1008,Grace Okafor,North,Mouse,4,8000,2026-01-12
+1009,Samuel Ade,South,Monitor,2,120000,2026-01-13
+1010,Grace Okafor,north,Mouse,4,8000,2026-01-12
+1011,Emeka Paul,West,Laptop,1,450000,2026-01-15
+1012,Ada Bello,East,Phone,2,250000,2026-01-16
