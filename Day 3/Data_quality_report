@@ -1,0 +1,118 @@
+# Day 3 -- Excel Practice Challenge Report
+
+## Topic
+
+**Excel Formulas, Functions, Relative References, and Absolute
+References**
+
+## Objective
+
+Practice using Excel formulas and functions to perform calculations
+across four datasets, and understand how relative and absolute cell
+references behave when formulas are copied down a column.
+
+## Workbook Overview
+
+The practice workbook contains four exercise sheets, each with 100 data
+records:
+
+1.  Freelance Tracker
+2.  Ad Spend
+3.  Online Orders
+4.  Tuition Calculator
+
+## Tasks and Results
+
+### 1. Freelance Tracker
+
+**Task:** Calculate each freelancer's total pay, then use summary
+functions to analyse hours worked and hourly rates.
+
+-   Total pay formula: `=B2*C2`
+-   Total hours: `=SUM(B2:B101)`
+-   Average hourly rate: `=AVERAGE(C2:C101)`
+-   Maximum hours: `=MAX(B2:B101)`
+-   Minimum hours: `=MIN(B2:B101)`
+
+**Verified results from the 100 records:**
+
+  Metric                              Result
+  ------------------------------ -----------
+  Total hours worked                   3,496
+  Average hourly rate                \$57.57
+  Maximum hours worked                    50
+  Minimum hours worked                    21
+  Total pay across all records     \$201,776
+
+**Review note:** The summary formulas are present, but the summary
+labels and results are not arranged clearly. Reorganise the summary area
+so each metric label sits beside its corresponding formula/result.
+
+### 2. Ad Spend
+
+**Task:** Calculate a platform fee equal to 10% of each advertising
+budget.
+
+-   Formula: `=B2*0.1`
+-   The formula is filled down through all 100 records.
+-   This uses a **relative reference**: the row reference changes as the
+    formula is copied down.
+
+**Review result:** The formula pattern is correct.
+
+### 3. Online Orders
+
+**Task:** Calculate the tax amount for each order using its item price
+and row-level tax rate.
+
+-   Formula: `=B2*C2`
+-   The formula is filled down through all 100 orders.
+
+**Review result:** The formula pattern is correct and uses the tax rate
+from the same row as each order.
+
+### 4. Tuition Calculator
+
+**Task:** Apply the 20% scholarship rate in cell C2 to every student's
+base tuition.
+
+-   Formula: `=B2*$C$2`
+-   The formula is filled down through all 100 student records.
+-   `$C$2` is an **absolute reference**, so the formula continues to use
+    the same scholarship-rate cell when copied down.
+
+**Correction required:** Cell C2 currently contains `0.20` stored as
+text. Replace it with the numeric value `20%` (or enter `0.2` and format
+the cell as Percentage). Keep the formula `=B2*$C$2`.
+
+**Presentation improvement:** Rename the column heading `Discount fee`
+to `Scholarship Amount ($)` to make the calculated value clearer.
+
+## Key Concepts Practised
+
+-   Multiplication formulas for row-level calculations.
+-   `SUM`, `AVERAGE`, `MIN`, and `MAX` functions.
+-   Relative references that adjust when copied.
+-   Absolute references that remain fixed when copied.
+-   Applying formulas consistently across 100 records per exercise.
+
+## Final Review Checklist
+
+-   [ ] Reorganise the Freelance Tracker summary labels and
+    formulas/results.
+-   [ ] Convert Tuition Calculator cell C2 from text to a numeric 20%
+    value.
+-   [ ] Rename `Discount fee` to `Scholarship Amount ($)`.
+-   [ ] Recheck the tuition calculations after correcting C2.
+-   [ ] Save the corrected workbook before publishing it.
+
+## Learning Outcome
+
+This exercise strengthened the ability to use Excel formulas and
+built-in functions to automate calculations across multiple records. It
+also demonstrated when to use relative references and when to lock a
+cell with an absolute reference.
+
+**Status:** Core formula patterns are in place. Complete the listed
+corrections before treating the workbook as the final polished portfolio
+submission.
