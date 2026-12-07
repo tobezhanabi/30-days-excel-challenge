@@ -1,0 +1,80 @@
+# **Day 05 – Excel Data Visualization (Part 1)**
+
+
+
+Excel Challenge · Day 05
+
+4 Charts
+
+
+
+## **Objective**
+
+Practice creating effective data visualizations in Microsoft Excel to communicate insights, identify patterns, compare performance, and understand data distribution.
+
+## **Tasks Completed**
+
+### **1. Bar / Column Chart – Product Sales**
+
+- Compare weekly sales across different products.
+- Identify the highest and lowest-selling products.
+- Sort products by sales where appropriate.
+- Add a descriptive chart title and data labels.
+
+### **2. Line Chart – Profit Trends**
+
+- Visualize monthly profit trends from January to August.
+- Identify months with the highest and lowest profits.
+- Observe changes and patterns in profitability.
+- Include appropriate axis labels.
+
+### **3. Pie Chart – Expense Distribution**
+
+- Visualize how expenses are distributed across categories.
+- Identify the largest and smallest expense categories.
+- Display percentage contributions or data labels.
+- Ensure the chart is easy to interpret.
+
+### **4. Treemap Chart – Department Sales**
+
+- Analyze product sales distribution across departments.
+- Compare products within different departments.
+- Identify products contributing the most to sales.
+- Use the treemap to understand the overall sales distribution.
+
+## **Excel Skills Practiced**
+
+- Creating bar and column charts.
+- Creating line charts.
+- Creating pie charts.
+- Creating treemap charts.
+- Sorting data before visualization.
+- Adding chart titles and axis labels.
+- Using data labels.
+- Applying appropriate chart formatting and colors.
+- Choosing suitable charts for different datasets.
+
+## **Key Learning Outcomes**
+
+By completing this challenge, I practiced how to:
+
+1. Transform raw data into meaningful visual representations.
+2. Select appropriate chart types based on the data.
+3. Communicate business insights visually.
+4. Identify trends, comparisons, and distributions.
+5. Create clean, professional-looking Excel charts.
+
+## **Tools Used**
+
+\- Microsoft Excel
+
+## **Files**
+
+- `Day05_Practice_Challenge.xlsx` – Original practice workbook.
+- `Day05_Practice_Challenge_solu.xlsx` – Solution/reference workbook.
+
+## **Reflection**
+
+Data visualization makes it easier to understand large amounts of information and communicate findings. Different chart types serve different purposes, and selecting the right visualization is important when presenting business data.
+
+**Challenge:** 4 visualizations completed as part of my 4-week Excel and SQL learning challenge.
